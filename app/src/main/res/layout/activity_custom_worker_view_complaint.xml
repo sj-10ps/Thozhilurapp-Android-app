@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F5F5F5"
+    android:gravity="center"
+    tools:context=".Custom_worker_view_complaint">
+
+    <!-- Complaint Description Label and Section -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Complaint Description"
+
+        android:textColor="#333333"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp"
+        android:layout_marginTop="8dp"/>
+
+    <TextView
+        android:id="@+id/descriptions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Complaint text goes here."
+        android:textColor="#333333"
+        android:textSize="16sp"
+        android:layout_marginBottom="12dp"
+        android:padding="10dp"
+        android:background="#FFFFFF"/>
+
+    <!-- Reply Label and Section -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Reply"
+        android:textColor="#333333"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp"
+        android:layout_marginTop="8dp"/>
+
+    <TextView
+        android:id="@+id/reply"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Reply goes here."
+        android:textColor="#333333"
+        android:textSize="16sp"
+        android:layout_marginBottom="12dp"
+        android:padding="10dp"
+        android:background="#FFFFFF"/>
+
+    <!-- Date Label and Section -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Date"
+        android:textColor="#333333"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp"
+        android:layout_marginTop="8dp"/>
+
+    <TextView
+        android:id="@+id/date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Date: 23 Nov 2024"
+        android:textColor="#666666"
+        android:textSize="16sp"
+        android:layout_marginBottom="12dp"
+        android:padding="10dp"
+        android:background="#FFFFFF"/>
+
+    <!-- Reply Date Label and Section -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Reply Date"
+        android:textColor="#333333"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp"
+        android:layout_marginTop="8dp"/>
+
+    <TextView
+        android:id="@+id/reply_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Reply Date: Pending"
+        android:textColor="#666666"
+        android:textSize="16sp"
+        android:layout_marginBottom="12dp"
+        android:padding="10dp"
+        android:background="#FFFFFF"/>
+
+</LinearLayout>

@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#f0f4f7"
+    tools:context=".Mateprofile">
+
+    <!-- Government Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#003366"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/govLogo"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:contentDescription="Government Logo"
+            android:src="@drawable/gov_logo" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_weight="1"
+            android:text="Official Government Portal"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Profile Section Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:background="#E5E9ED"
+        android:text="USER PROFILE"
+        android:textColor="#003366"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <!-- Profile Information Notice -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:background="#F2F7FB"
+        android:text="The information below is protected under the Privacy Act and is for authorized use only."
+        android:textColor="#555555"
+        android:textSize="14sp" />
+
+    <!-- Profile List Container - IMPROVED ALIGNMENT -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        app:cardCornerRadius="4dp"
+        app:cardElevation="2dp">
+
+        <!-- You can add profile details or other content here -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Profile Information"
+                android:textStyle="bold"
+                android:textSize="14sp" />
+
+            <!-- Additional Profile Details (e.g., Name, Age, etc.) -->
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <!-- Action Button Section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="#E5E9ED">
+
+        <!-- ListView with wrap_content height to prevent overflow -->
+        <ListView
+            android:id="@+id/viewprofile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clipToPadding="false"
+            android:divider="#E5E9ED"
+            android:dividerHeight="1dp"
+            android:listSelector="@android:color/transparent"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginTop="8dp"
+            android:text="Last updated: 03/03/2025 | Contact Support: 1-800-GOV-HELP"
+            android:textColor="#555555"
+            android:textSize="12sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/editmate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="EDIT PROFILE"
+            android:textColor="#FFFFFF"
+            app:cornerRadius="4dp"
+            android:backgroundTint="#003366"
+            android:padding="12dp" />
+
+    </LinearLayout>
+
+</LinearLayout>

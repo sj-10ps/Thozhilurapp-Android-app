@@ -1,0 +1,18 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Solid background color -->
+    <solid android:color="#3C3C3C"/>
+
+    <!-- Rounded corners -->
+    <corners android:radius="30dp"/>
+
+    <!-- Padding for better inner spacing -->
+    <padding android:left="20dp" android:right="20dp" android:top="10dp" android:bottom="10dp"/>
+
+    <!-- Border shadow effect -->
+    <stroke android:color="#FF6347" android:width="2dp"/>
+
+    <!-- Focus effect (optional) -->
+    <gradient android:startColor="#FF6347"
+        android:endColor="#FF6347"
+        android:angle="90"/>
+</shape>

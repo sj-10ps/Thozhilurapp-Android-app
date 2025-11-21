@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@android:color/white"
+    tools:context=".Uploadrequirements">
+
+    <!-- Scrollable container for the content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@android:color/white">
+
+        <!-- Title Text -->
+        <TextView
+            android:id="@+id/textView12"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Upload Work Requirements"
+            android:textSize="25sp"
+            android:gravity="center"
+            android:layout_marginBottom="20dp"
+            android:textColor="#003366"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-condensed"/>
+
+        <!-- Shelter Availability Section -->
+        <TextView
+            android:id="@+id/textView13"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Shelter Availability"
+            android:textSize="20sp"
+            android:textColor="#003366"
+            android:layout_marginBottom="10dp"
+            android:fontFamily="sans-serif-condensed"/>
+
+        <RadioGroup
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp">
+
+            <RadioButton
+                android:id="@+id/s_available"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Available"
+                android:textSize="16sp"
+                android:textColor="#003366"
+                android:fontFamily="sans-serif-condensed"/>
+
+            <RadioButton
+                android:id="@+id/s_unavailable"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Not Available"
+                android:textSize="16sp"
+                android:textColor="#003366"
+                android:fontFamily="sans-serif-condensed"/>
+        </RadioGroup>
+
+        <!-- Babies On Worksite Section -->
+        <TextView
+            android:id="@+id/textView14"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Babies On Worksite"
+            android:textSize="20sp"
+            android:textColor="#003366"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="10dp"
+            android:fontFamily="sans-serif-condensed"/>
+
+        <RadioGroup
+            android:id="@+id/radio1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp">
+
+            <RadioButton
+                android:id="@+id/present"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Present"
+                android:textSize="16sp"
+                android:textColor="#003366"
+                android:fontFamily="sans-serif-condensed"/>
+
+            <RadioButton
+                android:id="@+id/absent"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Absent"
+                android:textSize="16sp"
+                android:textColor="#003366"
+                android:fontFamily="sans-serif-condensed"/>
+        </RadioGroup>
+
+        <!-- Tools Requirements Section -->
+        <TextView
+            android:id="@+id/textView15"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tools Requirements"
+            android:textSize="20sp"
+            android:textColor="#003366"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="10dp"
+            android:fontFamily="sans-serif-condensed"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:hint="Enter tools required"
+            app:boxStrokeColor="#003366"
+            app:hintTextColor="#003366">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/tools"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textMultiLine"
+                android:textColor="#003366"
+                android:fontFamily="sans-serif-condensed"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Overall Work Description Section -->
+        <TextView
+            android:id="@+id/textView16"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Overall Work Description"
+            android:textSize="20sp"
+            android:textColor="#003366"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="10dp"
+            android:fontFamily="sans-serif-condensed"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:hint="Enter work description"
+            app:boxStrokeColor="#003366"
+            app:hintTextColor="#003366">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/des"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textMultiLine"
+                android:textColor="#003366"
+                android:fontFamily="sans-serif-condensed"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Submit Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/submit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Upload"
+            android:textSize="18sp"
+            android:backgroundTint="#003366"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="20dp"
+            android:fontFamily="sans-serif-condensed"
+            app:cornerRadius="4dp"/>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

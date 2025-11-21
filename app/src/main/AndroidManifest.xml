@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.myapplication">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/gov__logo"
+        android:label="TMS"
+        android:roundIcon="@drawable/gov_logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyApplication"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+        <activity
+            android:name=".Custom_worker_view_complaint"
+            android:exported="false" />
+        <activity
+            android:name=".Newmemberadd"
+            android:exported="false" />
+        <activity
+            android:name=".Editcard"
+            android:exported="false" />
+        <activity
+            android:name=".Workerinsurance"
+            android:exported="false" />
+        <activity
+            android:name=".Workerwage"
+            android:exported="false" />
+        <activity
+            android:name=".Workerviewcomplaint"
+            android:exported="false" />
+        <activity
+            android:name=".Workermustroll"
+            android:exported="false" />
+        <activity
+            android:name=".Sendcomplaint"
+            android:exported="false" />
+        <activity
+            android:name=".Updateworkprogress"
+            android:exported="false" />
+        <activity
+            android:name=".Workerassignedduties"
+            android:exported="false" />
+        <activity
+            android:name=".Workerattendance"
+            android:exported="false" />
+        <activity
+            android:name=".Workerrequestjob"
+            android:exported="false" />
+        <activity
+            android:name=".Cardworkers"
+            android:exported="false" />
+        <activity
+            android:name=".Viewworkercard"
+            android:exported="false" />
+        <activity
+            android:name=".Replytocomplaint"
+            android:exported="false" />
+        <activity
+            android:name=".Accidentreported"
+            android:exported="false" />
+        <activity
+            android:name=".Accidentreporting"
+            android:exported="false" />
+        <activity
+            android:name=".Mateattendancehistory"
+            android:exported="false" />
+        <activity
+            android:name=".Attendancereport"
+            android:exported="false" />
+        <activity
+            android:name=".Workstatus"
+            android:exported="false" />
+        <activity
+            android:name=".Eveningattendance"
+            android:exported="false" />
+        <activity
+            android:name=".Morningattendance"
+            android:exported="false" />
+        <activity
+            android:name=".Mustroll"
+            android:exported="false" />
+        <activity
+            android:name=".Uploadedrequirements"
+            android:exported="false" />
+        <activity
+            android:name=".Uploadrequirements"
+            android:exported="false" />
+        <activity
+            android:name=".Workerdetails"
+            android:exported="false" />
+        <activity
+            android:name=".Viewcomplaints"
+            android:exported="false" />
+        <activity
+            android:name=".Workrequirements"
+            android:exported="false" />
+        <activity
+            android:name=".Matedutyhistory"
+            android:exported="false" />
+        <activity
+            android:name=".Assignedduties"
+            android:exported="false" />
+        <activity
+            android:name=".Jobrequests"
+            android:exported="false" />
+        <activity
+            android:name=".Manageworkers"
+            android:exported="false" />
+        <activity
+            android:name=".Editmate"
+            android:exported="false" />
+        <activity
+            android:name=".Mateprofile"
+            android:exported="false" />
+        <activity
+            android:name=".registration2"
+            android:exported="false" />
+        <activity
+            android:name=".Registration"
+            android:exported="false" />
+        <activity
+            android:name=".Workerhome"
+            android:exported="false" />
+        <activity
+            android:name=".Matehome"
+            android:exported="false" />
+
+        <activity
+            android:name=".Login"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
